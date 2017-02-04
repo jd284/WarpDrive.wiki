@@ -24,7 +24,7 @@ Note that this won't always prevent you from crashing into Kerbin. If you're war
 Make sure all of your ship fits in the warp bubble, or any parts sticking out will explode. For the 0.625m drive, the bubble has a radius of only 5m, whereas the 2.5m drive has a bubble radius of 20m. You can enable the bubble guide in the VAB to see how big it is.
 
 ## Start Warping
-Once you have taken care of the above points, you can start your warp drive! But first cut your throttle to be safe. Accidentally going somewhere at faster than the speed of light can take you very far away, or into the core of the Mun which is generally not a recommended place for a warp ship to hang out. 
+Once you have taken care of the above points, you can start your warp drive! But first cut your throttle to be safe. Accidentally going somewhere at faster than the speed of light can take you very far away, or into the core of the Mun which is generally not a recommended place for a warp ship to hang out.  Also if you've used a regular rocket engine to get high enough, make sure to turn it off before warping or you'll be wasting all your remaining fuel!
 
 For journeys around a planet, it's a good idea to lower the thrust limiter to something like 30%. At full throttle you'd be out of the Kerbin's SOI in a fraction of a second! So increase that throttle slowly and carefully. Your warp speed increases exponentially with throttle.
 
@@ -37,6 +37,7 @@ And unless you have a huge oversized nuclear reactor that can completely satisfy
 The warp drive just moves you through space and (at least in the default configuration) does not affect your velocity at all. Unlike for example Hohmann transfers, your velocity at intercept will not automatically be somewhat close to the target velocity. If you're not careful, you could need a delta-V of 10k+ m/s to achieve orbit.
 
 This is has two reasons:
+
 1. Planets closer to the sun have higher orbital speeds, and planets further out have lower orbital speeds.
 2. When your target is at a different phase angle, in addition to the speed its direction is also different, contributing to the delta-v you would need to achieve orbit.
 
