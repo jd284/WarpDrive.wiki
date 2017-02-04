@@ -6,10 +6,10 @@ Please note that for simplicity, the descriptions below all assume that your war
 * [Basics](#basics)
 * [General Strategies](#general-strategies)
 * [Changing Speed](#changing-speed)
-* [Changing Direction](#changing-direction)
-* [Changing Inclination](#changing-inclination)
+* [Achieving Orbit](#achieving-orbit)
+* [Matching Planes](#matching-planes)
 * [Rendezvous with a target](#rendezvous-with-a-target)
-* [Achieve Orbit](#achieve-orbit)
+* [Changing Direction](#changing-direction)
 
 ***
 
@@ -52,24 +52,53 @@ What's happening here is that the planet accelerates the ship towards it, increa
 
 Basically all of the following maneuvers could also be done instead by first reducing your velocity to zero using this technique, and then increasing it again in just the right direction. However usually there's more elegant ways to accomplish this instead.
 
-# Changing Direction
+# Achieve Orbit
 
-To only change direction but not speed, the easiest way is to enter a circular orbit. This only works if your speed is not higher than the orbital speed at an altitude equal to the planet radius. Otherwise you need to slow down first.
+This tutorial explains how to enter a circular orbit.
 
-1. Point your ship at the artificial horizon on your navball, just below the prograde or retrograde vector.
-2. Slowly warp forward, keeping pointing roughly at the horizon, until your prograde vector also lies on the horizon.
-3. At this point, you're either at the apoapsis or periapsis of your orbit.
-4. If you're at apoapsis, burn _away_ from the planet until your orbit is circular.
-5. If you're at periapsis, burn _towards_ the planet until your orbit is circular.
+1. If you want to orbit at a particular altitude, find out or estimate the required orbital speed, for example using the formula at [Tutorial: Basic Orbiting](http://wiki.kerbalspaceprogram.com/wiki/Tutorial:_Basic_Orbiting_(Technical)#Stabilizing_your_orbit). Otherwise just remember, lower orbit = higher speed.
+2. [Change to the right speed](#changing-speed) as explained above. Even if you don't care about the orbit altitude, if your speed is higher than the orbital speed at an altitude equal to the planet radius, you also need to slow down first, or the warp drive will shut down before you achieve orbit!
+3. Point your ship roughly at the artificial horizon on your navball, just above the prograde or retrograde vector, whichever of these is in the _brown_ half of the navball. If it's easier to see, you can also point below either the radial in or out marker, whichever is in the _blue_ half of the navball.
+4. Slowly warp forward, keeping pointing roughly at the horizon, until your prograde vector also lies on the horizon.
+5. At this point, you're either at the apoapsis or periapsis of a still elliptical orbit.
+6. If you're at apoapsis, burn straight _away_ from the planet (90 deg pitch in the blue) until your orbit is circular.
+7. If you're at periapsis, burn directly _towards_ the planet (-90 deg pitch in the brown) until your orbit is circular.
 
-Now simply wait until your ship has moved along the orbit and the direction is what you wanted.
+# Matching Planes
 
-Note that your velocity will only change to directions within your orbital plane. For other directions, you need to change your inclination at step 3, see the tutorial below.
+To change inclination with the warp drive, forget about the AN/DN markers. You will perform the maneuver far away from these markers!
 
-Also, if your speed is so low that the resulting orbit has a very long orbital period, you can first increase your speed using the previous mini-tutorial, then changing direction, and finally speeding up again.
+1. To match planes with your target, the goal is to find a place along your orbit where both your orbits are parallel to each other. There are always two such places roughly in the middle between the AN/DN markers. Either place is fine, or just pick the closer one.
+2. Finding this place is easy in map mode. Set the focus to the central planet, then tilt your view until you can find a place where both orbital curve touch tangentially, instead of crossing each other or having any separation.
+3. Place a maneuver node at this place. Now rotate the view back so that the node is on the left or right side of the planet.
+4. Pull the normal or anti-normal handles of the node towards the target orbit. Note that this is only for knowing when to start warping and in which direction, we're not doing a regular orbital maneuver! So it doesn't matter how much delta-V your node has.
+5. Point your ship to the maneuver node and time-warp to the maneuver.
+6. Set your pilot to hold the ship at the normal or anti-normal direction corresponding to the maneuver node. Delete the maneuver node if you like, we'll no longer need it and it'll only be confusing.
+7. Slowly warp forward in a way that your ship rotation can follow the rotation of your orbit, and watch the AN/DN nodes for your relative inclination. Stop warping when the relative inclination no longer goes down.
 
-# Changing Inclination
+Depending on how accurately you found the right place to start warping, you can get the relative inclination all the way down to 0 degrees, or less accurately it won't go below 0.5 or 1  degree. In that case you can repeat the maneuver, or deactivate the warp drive and do the remaining plane change the usual way, but now again _at_ the AN/DN nodes!
 
 # Rendezvous with a target
 
-# Achieve Orbit
+To rendezvous with a target, be it another ship or a moon or planet, will consist of several of the above maneuvers. Basically the idea is to kill your relative velocities using these maneuvers, and then quickly warp to your target with the velocity already correct.
+
+Note that if you plan to enter orbit around your target, you do not want to kill the relative velocity completely or you will enter the SOI with 0 m/s velocity. Now this isn't necessarily a bad thing, it just means that to enter orbit you will first have to increase your velocity again that you so painstakingly reduced in the previous step.
+
+This assumes that your target is in a circular or mildly elliptical orbit. For highly eccentric orbits, it will be easier to first kill your speed and then accelerate in the direction of your target's velocity using the first tutorial.
+
+1. [Match speeds](#changing-speed). In the first maneuver, you will change your speed, regardless of direction, to that of your target as indicated in the map view.
+2. [Match planes](#matching-planes). Next, match planes with your target as explained above.
+3. Matching velocity: we will do this in a completely counter-intuitive way
+
+# Changing Direction
+
+To only change direction but not speed, the easiest way is to enter a circular orbit.
+
+Note that if you're changing direction to [rendezvous with a target](#rendezvous-with-a-target), that tutorial will generally work better instead.
+
+1. [Achieve a circular orbit](#achieve-orbit).
+2. If the final velocity is in a different orbital plane, [change your inclination](#matching-planes) appropriately.
+3. Wait until your ship has moved along the orbit and the direction is what you wanted.
+
+Also, if your speed is so low that the resulting orbit has a very long orbital period, you can first [increase your speed](#changing-speed), then change direction, and finally speed up again.
+
