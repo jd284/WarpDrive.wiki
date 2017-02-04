@@ -2,13 +2,11 @@
 
 ![Alcubierre Warp Drive summary](http://i.imgur.com/g25Oera.png)
 
-# Basic Usage
-
 ## Getting started
 
 To start up your fancy new warp drive you need to
 * be able to generate lots of electricity for the Exotic Matter conversion that is the fuel of your warp drive: A decent sized nuclear reactor or similar is recommended, though in a pinch lots of Gigantor solar panels will do.
-* be far enough away from the nearest source of gravity: you need to be at an altitude equal or higher than the radius of the body you're orbiting. For example, on Kerbin you need to be at least 600 km above the surface. It doesn't have to be a circular orbit though.
+* be far enough away from the nearest source of gravity: you need to be at an altitude equal or higher than the 1.5 times radius of the body you're orbiting for the small drive, or 1 times the radius for the large drive. For example, on Kerbin you need to be at least 600 km above the surface for the 2.5m drive. It doesn't have to be a circular orbit though.
 * make sure all of your ship fits in the warp bubble, or any parts sticking out will explode. For the 0.625m drive, the bubble has a radius of only 5m, whereas the 2.5m drive has a bubble radius of 20m. You can enable the bubble guide in the VAB to see how big it is.
 
 Once you have taken care of the above points, you can start your warp drive! But first cut your throttle to be safe. Accidentally going somewhere at faster than the speed of light can take you very far away. 
@@ -29,11 +27,13 @@ This is has two reasons:
 
 So unlike for Hohmann transfers, warp drive transfers are easiest when the phase angle is 0 degrees!
 
-To help with this, the warp drive has different two operating modes.
+To help with this, the warp drive has different two operating modes. Also you can use certain [Warp Drive Maneuvers](Warp-Drive-Maneuvers) instead.
 
 ## Conservation Mode
 
 When you design your warp ship, the warp drive has an important option that determines how it operates: the conservation mode.
+
+Note that you cannot change this setting in flight, so be careful that you set it correctly when designing the ship.
 
 ### Velocity Conservation (default)
 
@@ -47,4 +47,12 @@ This mode is a little harder to understand. Instead of simply conserving velocit
 
     L = r × m × v
 
-This means
+Given a constant (conserved) angular momentum L and vessel mass m, this then means
+
+    v = L / r / m
+
+In other words, as your radius r from the SOI center increases, your velocity v decreases and vice versa.
+
+This can take some getting used to how it works, but it may help in certain cases with the delta-v required to achieve orbit.
+
+Since the setting can only be changed at design time and not in flight, it is often easier to just perform [Warp Drive Maneuvers](Warp-Drive-Maneuvers) for the required delta-V changes instead of using this option.
