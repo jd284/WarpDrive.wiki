@@ -9,14 +9,14 @@ To start up your fancy new warp drive you need three things:
 ### 1. Electricity
 For long-term operation, you need to be able to generate lots of electricity for the Exotic Matter conversion that is the fuel of your warp drive.
 
-A decent sized nuclear reactor or similar is recommended, though in a pinch lots of Gigantor solar panels will do.
+A decent sized nuclear reactor or similar is recommended, though in a pinch lots of Gigantor solar panels will do. Note that you don't need to satisfy the full capacity of 10k EC/s, it's fine if the converter runs only at a small fraction of this, it'll just take a bit longer.
 
 If you launch your warp ship from Kerbin and not e.g. by Extraplanetary Launchpads, the initial supply of Exotic Matter may be enough to play with the warp drive for quite a while even without enough electricity for the converter.
 
 ### 2. Altitude
 You need to be far enough away from the nearest source of gravity. 
 
-To be exact, you need to be at an altitude equal or higher than the 1.5 times radius of the body you're orbiting for the .625m drive, or 1 times the radius for the 2.5m drive. For example, on Kerbin you need to be at least 600 km above the surface for the 2.5m drive. It doesn't have to be a circular orbit though.
+To be exact, you need to be at an altitude equal or higher than 1.5 times the radius of the body you're orbiting for the .625m drive, or 1 times the radius for the 2.5m drive. For example, on Kerbin you need to be at least 600 km above the surface for the 2.5m drive. It doesn't have to be a circular orbit though.
 
 Note that this won't always prevent you from crashing into Kerbin. If you're warping too fast, the warp drive may not cut out fast enough to save you. So look where you're going and what's in the way!
 
@@ -30,7 +30,7 @@ For journeys around a planet, it's a good idea to lower the thrust limiter to so
 
 Make sure you stay far enough away from any planets or moons on the way, so look where you're going. Be prepared to cut the throttle quickly if things get too hectic.
 
-And unless you have a huge oversize nuclear reactor that can completely satisfy the Exotic Matter converter running at 100%, you will want to turn off the converter after it has generated enough Exotic Matter, or the warp drive itself will run out of electricity while it operates.
+And unless you have a huge oversized nuclear reactor that can completely satisfy the Exotic Matter converter running at 100%, you will want to turn off the converter after it has generated enough Exotic Matter, or the warp drive itself will run out of electricity while it operates.
 
 ## Interplanetary Travel
 
