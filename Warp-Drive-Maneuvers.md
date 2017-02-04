@@ -42,8 +42,8 @@ For example, when trying to rendezvous with a target (a ship or a moon), you fin
 This section explains how you can change your prograde speed, without changing direction. This can be useful when you have to speed up or slow down to achieve orbit.
 
 1. Warp around the planet to the point where your orbit is practically a straight line. You do this by warping in a combination of the prograde and radial (inwards) directions. Take care not to go below the minimum altitude of the warp drive!
-2. For slowing down, your prograde vector should point _away_ from the planet. For speeding up, it should point _towards_ the planet. If it's in the wrong direction, you can warp past apoapsis (if you're going up), or you need to warp to the same spot on the opposite side of the planet.
-3. Point your ship in the retrograde direction, and increase the warp throttle until your warp speed is about equal to your ship's velocity. Keep adjusting the throttle to maintain this situation until you reach your target speed. Note that reducing the thrust limiter can help in adjusting the throttle properly.
+2. For slowing down, your prograde vector should point _away_ from the planet. For speeding up, it should point _towards_ the planet. If it's in the wrong direction, you can time-warp through apoapsis and back down (if you're going up), or you need to warp to the same spot on the opposite side of the planet.
+3. Point your ship in the retrograde direction, and increase the warp throttle until your warp speed (from the part info window) is about equal to your ship's velocity. Keep adjusting the throttle to maintain this situation until you reach your target speed. Note that reducing the thrust limiter can help in adjusting the throttle properly.
 4. The closer you do this to the planet, the faster your speed will change. But be careful not to get too close or the warp drive will shut down and you'll have a _very_ unpleasant re-entry followed by severe lithobraking if your ship was still instact. 
 5. Speed also changes faster the more massive and the smaller the central body is. For large changes (several km/s and up), warping near the sun or maybe Eve is the best place to do it. Just make sure you're not close to overheating. And never try it on Gilly, or you'll be doing it for weeks.
 6. If keeping this up for a few minutes is too boring, you can also warp retrograde for a bit, cut the throttle, and time-warp until you're back at the original position, and then repeat.
@@ -83,7 +83,9 @@ Depending on how accurately you found the right place to start warping, you can 
 
 To rendezvous with a target, be it another ship or a moon or planet, will consist of several of the above maneuvers. Basically the idea is to kill your relative velocities using these maneuvers, and then quickly warp to your target with the velocity already correct.
 
-Note that if you plan to enter orbit around your target, you do not want to kill the relative velocity completely or you will enter the SOI with 0 m/s velocity. Now this isn't necessarily a bad thing, it just means that to enter orbit you will first have to increase your velocity again that you so painstakingly reduced in the previous step. Better to just leave the relative velocity equal to the orbital velocity around your target.
+This tutorial works best when the target has a fairly short orbital period, because you will spend up to half an orbital period to match velocities. For targets such as planets or moons with very long orbital periods, it is often better to just roughly reduce relative velocity by [changing speed](#changing-speed), and doing the remainder with the above maneuver to [achieve orbit](#achieve-orbit) instead after you've warped into their SOI.
+
+Note also that if you plan to enter orbit around your target, you do not want to kill the relative velocity completely or you will enter the SOI with 0 m/s velocity. Now this isn't necessarily a bad thing, it just means that to enter orbit you will first have to increase your velocity again that you so painstakingly reduced in the previous step. Better to just leave the relative velocity equal to the orbital velocity around your target.
 
 This assumes that your target is in a circular or only mildly elliptical orbit. For highly eccentric orbits or those with very long periods, it will be easier to first kill your speed and then accelerate in the direction of your target's velocity using the first tutorial.
 
@@ -91,7 +93,7 @@ We will do this maneuver in a completely counter-intuitive way: we will enter th
 
 1. [Match speeds](#changing-speed). In the first maneuver, you will change your speed, regardless of direction, to that of your target as indicated in the map view.
 2. [Match planes (retrograde)](#matching-planes). Next, match planes with your target as explained above, but warp in the opposite direction so that your inclination increases to 180 degree instead.
-3. If you target has a fairly elliptical orbit, try boosting radial in/out or prograde to get the orbits to be mirror copies of each other. In this case it may be easier to first match planes regularly, match the orbit, and then do a 180 degree plane change anywhere.
+3. Match orbits, but mirrored. Imagine a mirror standing at the AN/DN nodes, and warp towards the mirrored position corresponding to your current target's position. Basically you're trying to get the orbits to be near perfect mirror copies of each other. If your target has a fairly elliptical orbit, it may be easier to first match planes regularly, match the orbits, and then do a 180 degree plane change anywhere.
 3. Match velocity. Switch your navball to target, and just time-warp until your relative velocity is near zero. It's not a problem if it increases at first, but after less than half an orbit, there should've been a point where your velocities match.
 4. Now warp to the target. Take care to go around the planet and not straight through it or even just below the minimum altitude!
 
