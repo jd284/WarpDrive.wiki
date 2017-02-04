@@ -63,6 +63,7 @@ This tutorial explains how to enter a circular orbit.
 5. At this point, you're either at the apoapsis or periapsis of a still elliptical orbit.
 6. If you're at apoapsis, burn straight _away_ from the planet (90 deg pitch in the blue) until your orbit is circular.
 7. If you're at periapsis, burn directly _towards_ the planet (-90 deg pitch in the brown) until your orbit is circular.
+8. If somehow you find that you're going retrograde instead, just warp around the planet to the place exactly opposite your current position. No need for a 180 deg plane change when you've got a warp drive!
 
 # Matching Planes
 
@@ -86,9 +87,13 @@ Note that if you plan to enter orbit around your target, you do not want to kill
 
 This assumes that your target is in a circular or mildly elliptical orbit. For highly eccentric orbits, it will be easier to first kill your speed and then accelerate in the direction of your target's velocity using the first tutorial.
 
+We will do this maneuver in a completely counter-intuitive way: we will enter the same orbit as the target but  _retrograde_! The reason for this is that if we matched the orbit normally, there would never come a time where both vessels have a zero relative velocity, whereas with a retrograde orbit it happens twice per orbit.
+
 1. [Match speeds](#changing-speed). In the first maneuver, you will change your speed, regardless of direction, to that of your target as indicated in the map view.
-2. [Match planes](#matching-planes). Next, match planes with your target as explained above.
-3. Matching velocity: we will do this in a completely counter-intuitive way
+2. [Match planes (retrograde)](#matching-planes). Next, match planes with your target as explained above, but warp in the opposite direction so that your inclination increases to 180 degree.
+3. If you target has a fairly elliptical orbit, try boosting radial in/out or prograde to get the orbits to be mirror copies of each other. In this case it may be easier to first match planes regularly, match the orbit, and then do a 180 degree plane change.
+3. Match velocity. Switch your navball to target, and just time-warp until your relative velocity is near zero. It's not a problem if it increases at first, but after less than half an orbit, there should've been a point where your velocities match.
+4. Now warp to the target. 
 
 # Changing Direction
 
@@ -100,5 +105,4 @@ Note that if you're changing direction to [rendezvous with a target](#rendezvous
 2. If the final velocity is in a different orbital plane, [change your inclination](#matching-planes) appropriately.
 3. Wait until your ship has moved along the orbit and the direction is what you wanted.
 
-Also, if your speed is so low that the resulting orbit has a very long orbital period, you can first [increase your speed](#changing-speed), then change direction, and finally speed up again.
-
+Also, if your speed is so low that the resulting orbit has a very long orbital period, you can first [increase your speed](#changing-speed), then change direction, and finally speed up again. But in that case it may be easier to kill entirely kill your speed, and then speed up in the desired direction.
