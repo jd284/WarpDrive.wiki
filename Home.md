@@ -17,16 +17,34 @@ For journeys around a planet, it's a good idea to lower the thrust limiter to so
 
 Make sure you stay far enough away from any planets or moons on the way or the warp drive will deactivate.
 
-And unless you have a huge nuclear reactor that can
+And unless you have a huge oversize nuclear reactor that can completely satisfy the Exotic Matter converter running at 100%, you will want to turn off the converter after it has generated enough Exotic Matter, or the warp drive itself will run out of electricity while it operates.
+
+## Interplanetary Travel
+
+The warp drive just moves you through space and (at least in the default configuration) does not affect your velocity at all. Unlike for example Hohmann transfers, your velocity at intercept will not automatically be close to the target velocity. If you're not careful, you could need a delta-V of 10k+ m/s to achieve orbit.
+
+This is has two reasons:
+1. Planets closer to the sun have higher orbital speeds, and planets further out have lower orbital speeds.
+2. When your target is at a different phase angle, in addition to the speed its direction is also different, contributing to the delta-v you would need to achieve orbit.
+
+So unlike for Hohmann transfers, warp drive transfers are easiest when the phase angle is 0 degrees!
+
+To help with this, the warp drive has different two operating modes.
 
 ## Conservation Mode
 
-When you design your warp ship, the warp drive has an important option that determines how it works: the conservation mode.
+When you design your warp ship, the warp drive has an important option that determines how it operates: the conservation mode.
 
-This is needed because the warp drive just moves you through space. Unlike for example Hohmann transfers, your velocity at intercept will not be close to the target velocity. If you're note careful, you could need a delta-V of 10k+ m/s to achieve orbit.
-
-This is because 
-
-### Velocity Conservation
+### Velocity Conservation (default)
 
 In this mode, the warp drive simply moves your through space without changing your velocity at all. Your prograde vector will keep pointing in the same direction and the prograde speed will not change, except during an SOI transition as usual.
+
+Your orbit will change during warp accordingly. For instance, while a speed of 1700 m/s is good for a circular orbit about 600 km above Kerbin, when you warp away from Kerbin this same speed will be greater than the local escape velocity (remember that escape velocity decreases the further out you get!) and so your orbit will change to an escape trajectory.
+
+### Angular Momentum Conservation
+
+This mode is a little harder to understand. Instead of simply conserving velocity, the warp drive now conserves [angular momentum](https://en.wikipedia.org/wiki/Angular_momentum), as given by
+
+    L = r × m × v
+
+This means
