@@ -41,14 +41,14 @@ For example, when trying to rendezvous with a target (a ship or a moon), you fin
 
 This section explains how you can change your prograde speed, without changing direction. This can be useful when you have to speed up or slow down to achieve orbit.
 
-1. Warp around the planet to the point where your orbit is practically a straight line. You do this by warping in a combination of the prograde and radial (inwards) directions. Take care not to go below the minimum altitude!
+1. Warp around the planet to the point where your orbit is practically a straight line. You do this by warping in a combination of the prograde and radial (inwards) directions. Take care not to go below the minimum altitude of the warp drive!
 2. For slowing down, your prograde vector should point _away_ from the planet. For speeding up, it should point _towards_ the planet. If it's in the wrong direction, you need to warp to the opposite side of the planet.
 3. Point your ship in the retrograde direction, and increase the warp throttle until your warp speed is about equal to your ship's velocity. Keep adjusting the throttle to maintain this situation until you reach your target speed. Note that reducing the thrust limiter can help in adjusting the throttle properly.
-4. The closer you do this to the planet, the faster your speed will change. But be careful not to get too close or the warp drive will shut down and you'll have _very_ unpleasant re-entry followed by severe lithobraking if your ship is still instact. 
+4. The closer you do this to the planet, the faster your speed will change. But be careful not to get too close or the warp drive will shut down and you'll have a _very_ unpleasant re-entry followed by severe lithobraking if your ship is still instact. 
 5. Speed also changes faster the more massive and the smaller the central body is. For large changes (several km/s and up), warping near the sun or maybe Eve is the best place to do it. Just make sure you're not close to overheating. And never try it on Gilly, you'll be doing it for weeks.
 6. If keeping this up for a few minutes is too boring, you can also warp retrograde for a bit, cut the throttle, and time-warp until you're back at the original position, and then repeat.
 
-What's happening here is that the planet accelerates the ship towards it, increasing your speed towards it or reducing it away from it. At the same time you're using the warp drive to cancel any actual movement of your ship due to your velocity, so that you basically "hover" in place above the planet which it changes your speed.
+What's happening here is that the planet accelerates the ship towards it, increasing your speed towards it or reducing it away from it. At the same time you're using the warp drive to cancel any actual movement of your ship due to your velocity, so that you basically "hover" in place above the planet while it changes your speed.
 
 Basically all of the following maneuvers could also be done instead by first reducing your velocity to zero using this technique, and then increasing it again in just the right direction. However usually there's more elegant or reliable ways to accomplish this instead.
 
@@ -59,7 +59,7 @@ This tutorial explains how to enter a circular orbit.
 1. If you want to orbit at a particular altitude, find out or estimate the required orbital speed, for example using the formula at [Tutorial: Basic Orbiting](http://wiki.kerbalspaceprogram.com/wiki/Tutorial:_Basic_Orbiting_(Technical)#Stabilizing_your_orbit). Otherwise just remember, lower orbit equals higher speed.
 2. [Change to the right speed](#changing-speed) as explained above. Even if you don't care about the orbit altitude, if your speed is higher than the orbital speed at an altitude equal to the planet radius, you also need to slow down first, or the warp drive will shut down before you achieve orbit!
 3. Point your ship roughly at the artificial horizon on your navball, just above the prograde or retrograde vector, whichever of these is in the _brown_ half of the navball. If it's easier to see, you can also point below either the radial in or out marker, whichever is in the _blue_ half of the navball.
-4. Slowly warp forward, keeping pointing roughly at the horizon, until your prograde vector also lies on the horizon.
+4. Slowly warp forward, keeping pointing roughly at the horizon, until your prograde indicator also lies on the horizon.
 5. At this point, you're either at the apoapsis or periapsis of a still elliptical orbit.
 6. If you're at apoapsis, burn straight _away_ from the planet (90 deg pitch in the blue) until your orbit is circular.
 7. If you're at periapsis, burn directly _towards_ the planet (-90 deg pitch in the brown) until your orbit is circular.
@@ -93,7 +93,7 @@ We will do this maneuver in a completely counter-intuitive way: we will enter th
 2. [Match planes (retrograde)](#matching-planes). Next, match planes with your target as explained above, but warp in the opposite direction so that your inclination increases to 180 degree instead.
 3. If you target has a fairly elliptical orbit, try boosting radial in/out or prograde to get the orbits to be mirror copies of each other. In this case it may be easier to first match planes regularly, match the orbit, and then do a 180 degree plane change anywhere.
 3. Match velocity. Switch your navball to target, and just time-warp until your relative velocity is near zero. It's not a problem if it increases at first, but after less than half an orbit, there should've been a point where your velocities match.
-4. Now warp straight to the target.
+4. Now warp to the target. Take care to go around the planet and not straight through it or even just below the minimum altitude!
 
 You might still need to do a minor correction burn, but mostly you should've achieved a perfect rendezvous!
 
